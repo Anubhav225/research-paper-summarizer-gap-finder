@@ -1,6 +1,6 @@
 # 🔬 ResearchAI — Paper Summarizer & Gap Finder
 
-AI-powered research tool using **Groq API (free)**. Upload PDFs → summaries, comparisons, research gaps, thesis topics.
+AI-powered research tool using **Groq API**. Upload PDFs → summaries, comparisons, research gaps, thesis topics.
 
 ---
 
